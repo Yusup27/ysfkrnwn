@@ -1,12 +1,61 @@
 <svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="560" rx="28" fill="#E9F0FF"/>
-  <rect x="80" y="90" width="640" height="380" rx="24" fill="#FFFFFF"/>
-  <rect x="110" y="120" width="180" height="18" rx="9" fill="#5977D8"/>
-  <rect x="110" y="160" width="220" height="18" rx="9" fill="#CCD8FF"/>
-  <rect x="110" y="220" width="180" height="120" rx="18" fill="#DDE8FF"/>
-  <rect x="320" y="220" width="180" height="120" rx="18" fill="#EFF4FF"/>
-  <rect x="530" y="220" width="150" height="120" rx="18" fill="#DCE8FF"/>
-  <rect x="110" y="370" width="570" height="70" rx="18" fill="#102B68"/>
-  <rect x="150" y="390" width="180" height="18" rx="9" fill="#DCE8FF"/>
-  <rect x="412" y="390" width="200" height="18" rx="9" fill="#A8C3FF"/>
+  <defs>
+    <linearGradient id="bgSys" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D132A"/>
+      <stop offset="55%" stop-color="#0A0B18"/>
+      <stop offset="100%" stop-color="#1E1545"/>
+    </linearGradient>
+    <radialGradient id="sysGlow" cx="0.25" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0A0B18" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="560" rx="28" fill="url(#bgSys)"/>
+  <rect width="800" height="560" rx="28" fill="url(#sysGlow)"/>
+
+  <!-- Main Web App Dashboard Frame -->
+  <rect x="76" y="68" width="648" height="424" rx="22" fill="#111226" stroke="#7C3AED" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- Top Bar -->
+  <rect x="76" y="68" width="648" height="48" rx="22" fill="#171833"/>
+  <circle cx="108" cy="92" r="6" fill="#EF4444"/>
+  <circle cx="128" cy="92" r="6" fill="#F59E0B"/>
+  <circle cx="148" cy="92" r="6" fill="#10B981"/>
+  <rect x="280" y="82" width="240" height="20" rx="10" fill="#0D0E1F"/>
+  <text x="334" y="96" fill="#A78BFA" font-family="Consolas, monospace" font-size="11">sim-organisasi.app/dashboard</text>
+
+  <!-- Sidebar -->
+  <rect x="98" y="136" width="136" height="334" rx="14" fill="#161730"/>
+  <rect x="114" y="158" width="104" height="28" rx="8" fill="#7C3AED"/>
+  <text x="128" y="176" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Data Kader</text>
+  <rect x="114" y="200" width="90" height="12" rx="6" fill="#334155"/>
+  <rect x="114" y="226" width="100" height="12" rx="6" fill="#334155"/>
+  <rect x="114" y="252" width="80" height="12" rx="6" fill="#334155"/>
+  <rect x="114" y="278" width="96" height="12" rx="6" fill="#334155"/>
+
+  <!-- Stat Cards -->
+  <rect x="254" y="136" width="140" height="86" rx="14" fill="#181A36" stroke="#8B5CF6" stroke-opacity="0.3"/>
+  <text x="272" y="164" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Database Anggota</text>
+  <text x="272" y="198" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">Terpusat</text>
+
+  <rect x="410" y="136" width="140" height="86" rx="14" fill="#181A36" stroke="#8B5CF6" stroke-opacity="0.3"/>
+  <text x="428" y="164" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">E-Administrasi</text>
+  <text x="428" y="198" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">Otomatis</text>
+
+  <rect x="566" y="136" width="136" height="86" rx="14" fill="#181A36" stroke="#8B5CF6" stroke-opacity="0.3"/>
+  <text x="584" y="164" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Sertifikasi</text>
+  <text x="584" y="198" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">Digital</text>
+
+  <!-- Analytics Chart Panel -->
+  <rect x="254" y="240" width="448" height="230" rx="16" fill="#161730" stroke="#6366F1" stroke-opacity="0.25"/>
+  <text x="278" y="272" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Aktivitas Kaderisasi &amp; Program</text>
+  <!-- Bar & Line Graph -->
+  <rect x="286" y="370" width="32" height="72" rx="6" fill="#312E81"/>
+  <rect x="342" y="346" width="32" height="96" rx="6" fill="#4338CA"/>
+  <rect x="398" y="322" width="32" height="120" rx="6" fill="#6D28D9"/>
+  <rect x="454" y="336" width="32" height="106" rx="6" fill="#7C3AED"/>
+  <rect x="510" y="304" width="32" height="138" rx="6" fill="#8B5CF6"/>
+  <rect x="566" y="288" width="32" height="154" rx="6" fill="#A855F7"/>
+  <rect x="622" y="274" width="32" height="168" rx="6" fill="#38BDF8"/>
+  <polyline points="302,360 358,334 414,312 470,324 526,294 582,278 638,264" fill="none" stroke="#F472B6" stroke-width="3.5" stroke-linecap="round"/>
 </svg>

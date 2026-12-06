@@ -1,15 +1,49 @@
 <svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="560" rx="28" fill="#EEF5FF"/>
-  <rect x="80" y="90" width="640" height="120" rx="22" fill="#102B68"/>
-  <rect x="110" y="120" width="180" height="26" rx="13" fill="#E9F2FF"/>
-  <rect x="110" y="160" width="270" height="18" rx="9" fill="#A9C0FF"/>
-  <rect x="110" y="250" width="200" height="180" rx="18" fill="#FFFFFF"/>
-  <rect x="340" y="250" width="200" height="180" rx="18" fill="#DCE8FF"/>
-  <rect x="570" y="250" width="150" height="180" rx="18" fill="#FFFFFF"/>
-  <rect x="140" y="290" width="140" height="18" rx="9" fill="#102B68"/>
-  <rect x="140" y="324" width="110" height="18" rx="9" fill="#8EA9FF"/>
-  <rect x="370" y="290" width="140" height="18" rx="9" fill="#3F5BFF"/>
-  <rect x="370" y="324" width="100" height="18" rx="9" fill="#A0BEFF"/>
-  <rect x="600" y="290" width="90" height="18" rx="9" fill="#102B68"/>
-  <rect x="600" y="324" width="80" height="18" rx="9" fill="#A0BEFF"/>
+  <defs>
+    <linearGradient id="bgIpnu" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="50%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#1A1238"/>
+    </linearGradient>
+    <radialGradient id="emeraldViolet" cx="0.7" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D1025" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="560" rx="28" fill="url(#bgIpnu)"/>
+  <rect width="800" height="560" rx="28" fill="url(#emeraldViolet)"/>
+
+  <!-- Organizational Portal Browser Window -->
+  <rect x="84" y="76" width="632" height="408" rx="22" fill="#111428" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="2"/>
+  <rect x="84" y="76" width="632" height="52" rx="22" fill="#171B34"/>
+  <circle cx="118" cy="102" r="14" fill="#10B981" fill-opacity="0.2" stroke="#34D399" stroke-width="1.5"/>
+  <text x="111" y="106" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">PC</text>
+  <text x="142" y="107" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">PC IPNU Kota Bekasi — Portal Organisasi &amp; Kader</text>
+
+  <!-- Hero Banner Inside Portal -->
+  <rect x="112" y="150" width="576" height="156" rx="16" fill="#181D3B" stroke="#7C3AED" stroke-opacity="0.35"/>
+  <rect x="136" y="172" width="168" height="24" rx="12" fill="#10B981" fill-opacity="0.18"/>
+  <text x="150" y="188" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">PELAJAR • KADERISASI • DIGITAL</text>
+  <text x="136" y="226" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800">Kolaborasi &amp; Transformasi Pelajar</text>
+  <text x="136" y="254" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Pusat informasi program, literasi digital, dan jejaring pimpinan komisariat/anak cabang.</text>
+  <rect x="136" y="268" width="128" height="26" rx="13" fill="#7C3AED"/>
+  <text x="160" y="285" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Jelajahi Program</text>
+
+  <!-- 3 Pillar Cards -->
+  <rect x="112" y="326" width="180" height="128" rx="14" fill="#161932" stroke="#34D399" stroke-opacity="0.3"/>
+  <text x="132" y="360" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Kaderisasi</text>
+  <text x="132" y="384" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">MAKESTA, LAKMUD,</text>
+  <text x="132" y="402" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">&amp; Pembinaan Rutin</text>
+
+  <rect x="310" y="326" width="180" height="128" rx="14" fill="#161932" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <text x="330" y="360" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Media &amp; IT</text>
+  <text x="330" y="384" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Publikasi Kreatif &amp;</text>
+  <text x="330" y="402" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Literasi Teknologi</text>
+
+  <rect x="508" y="326" width="180" height="128" rx="14" fill="#161932" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="528" y="360" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Sinergi Daerah</text>
+  <text x="528" y="384" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Kolaborasi Lintas</text>
+  <text x="528" y="402" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Komunitas &amp; Instansi</text>
 </svg>
