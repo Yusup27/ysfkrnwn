@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV &amp; Profil Profesional — Yusup Kurniawan</title>
+    <link rel="icon" type="image/png" href="assets/images/logo-yk-mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink-900: #0f172a;
+        --ink-700: #334155;
+        --ink-500: #64748b;
+        --violet: #6d28d9;
+        --gold: #b48328;
+        --line: #e2e8f0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+        background: #090916;
+        color: var(--ink-900);
+        line-height: 1.6;
+        padding: 2rem 1rem 4rem;
+      }
+      .toolbar {
+        max-width: 850px;
+        margin: 0 auto 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.65rem 1.25rem;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: #161731;
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #7c3aed, #9333ea);
+        border-color: transparent;
+        box-shadow: 0 10px 24px rgba(124, 58, 237, 0.4);
+      }
+      .sheet {
+        max-width: 850px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 2.75rem 3rem;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+      .cv-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 2px solid var(--ink-900);
+      }
+      .cv-header-left {
+        display: flex;
+        align-items: center;
+        gap: 1.15rem;
+      }
+      .cv-logo {
+        width: 64px;
+        height: 64px;
+        border-radius: 14px;
+        object-fit: cover;
+        border: 1px solid #cbd5e1;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.85rem;
+        letter-spacing: -0.03em;
+        color: var(--ink-900);
+      }
+      .role-line {
+        margin: 0.2rem 0 0;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--violet);
+      }
+      .cv-contact {
+        text-align: right;
+        font-size: 0.82rem;
+        color: var(--ink-700);
+      }
+      .cv-contact div {
+        margin-bottom: 0.2rem;
+      }
+      .cv-section {
+        margin-top: 1.55rem;
+      }
+      .cv-section h2 {
+        margin: 0 0 0.75rem;
+        font-size: 0.86rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--violet);
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 0.35rem;
+      }
+      p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--ink-700);
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.25rem;
+      }
+      .item {
+        margin-bottom: 0.9rem;
+      }
+      .item:last-child {
+        margin-bottom: 0;
+      }
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 0.5rem;
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: var(--ink-900);
+      }
+      .item-sub {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--gold);
+        margin-bottom: 0.25rem;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        list-style: none;
+        padding: 0;
+        margin: 0.4rem 0 0;
+      }
+      .tags li {
+        padding: 0.25rem 0.65rem;
+        border-radius: 6px;
+        background: #f1f5f9;
+        color: var(--ink-900);
+        font-size: 0.78rem;
+        font-weight: 600;
+      }
+      @media (max-width: 680px) {
+        .sheet {
+          padding: 1.5rem;
+        }
+        .cv-header,
+        .grid-2 {
+          grid-template-columns: 1fr;
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .cv-contact {
+          text-align: left;
+        }
+      }
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        .toolbar {
+          display: none !important;
+        }
+        .sheet {
+          box-shadow: none;
+          border-radius: 0;
+          padding: 0.5cm;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a class="btn" href="index.html">← Kembali ke Website Portofolio</a>
+      <button class="btn btn-primary" type="button" onclick="window.print()">
+        Unduh / Simpan sebagai PDF
+      </button>
+    </div>
+
+    <main class="sheet">
+      <header class="cv-header">
+        <div class="cv-header-left">
+          <img class="cv-logo" src="assets/images/logo-yk-mark.png" alt="Logo YK" />
+          <div>
+            <h1>YUSUP KURNIAWAN</h1>
+            <p class="role-line">IT Enthusiast • Creative Editor • Ketua PC IPNU Kota Bekasi • CO @taktis.digital</p>
+          </div>
+        </div>
+        <div class="cv-contact">
+          <div><strong>Domisili:</strong> Kota Bekasi, Jawa Barat</div>
+          <div><strong>Instagram CO:</strong> @taktis.digital</div>
+          <div><strong>GitHub:</strong> github.com/Yusup27</div>
+          <div><strong>Web:</strong> yusup27.github.io/portofolio-ucup</div>
+        </div>
+      </header>
+
+      <section class="cv-section">
+        <h2>Ringkasan Profil</h2>
+        <p>
+          Pegiat teknologi informasi (Anak IT), Creative Video &amp; Visual Editor, sekaligus pemimpin organisasi kepemudaan
+          yang mengemban amanah sebagai <strong>Ketua PC IPNU Kota Bekasi</strong> serta <strong>CO di @taktis.digital</strong>.
+          Berfokus pada pengembangan website modern, perancangan sistem informasi, produksi &amp; editing konten kreatif,
+          serta manajemen kolaborasi strategis lintas organisasi dan komunitas digital.
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2>Pengalaman Kepemimpinan &amp; Peran Digital</h2>
+        <div class="item">
+          <div class="item-head">
+            <span>Ketua Pimpinan Cabang (PC) IPNU Kota Bekasi</span>
+            <span>Amanah Aktif</span>
+          </div>
+          <div class="item-sub">Ikatan Pelajar Nahdlatul Ulama — Kota Bekasi</div>
+          <p>
+            Memimpin tata kelola organisasi tingkat cabang, mengawal kaderisasi berjenjang pelajar, memperkuat literasi
+            dan media digital organisasi, serta menjalin kemitraan strategis antar lembaga.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span>CO (Chief Officer / Co-Founder) — Taktis Digital</span>
+            <span>Aktif</span>
+          </div>
+          <div class="item-sub">Instagram Resmi: @taktis.digital</div>
+          <p>
+            Mengarahkan pengembangan produk website, desain antarmuka (UI/UX), editing konten kreatif video/visual, dan
+            strategi identitas digital untuk organisasi, komunitas, maupun mitra brand.
+          </p>
+        </div>
+      </section>
+
+      <div class="grid-2">
+        <section class="cv-section">
+          <h2>Keahlian IT &amp; Editor Kreatif</h2>
+          <ul class="tags">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>Sistem Informasi</li>
+            <li>UI/UX Design</li>
+            <li>Video &amp; Visual Editing</li>
+            <li>Reels &amp; Motion Content</li>
+            <li>Graphic &amp; Brand Editing</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </section>
+
+        <section class="cv-section">
+          <h2>Keahlian Organisasi &amp; Manajerial</h2>
+          <ul class="tags">
+            <li>Kepemimpinan Strategis</li>
+            <li>Manajemen Kaderisasi</li>
+            <li>Public Speaking &amp; Orasi</li>
+            <li>Teknik Persidangan</li>
+            <li>Komunikasi Publik</li>
+            <li>Kemitraan Lintas Lembaga</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="cv-section">
+        <h2>Proyek Pilihan</h2>
+        <div class="item">
+          <div class="item-head">
+            <span>Taktis Digital Ecosystem (@taktis.digital)</span>
+            <span>Digital Agency &amp; Creative</span>
+          </div>
+          <p>Pengembangan layanan web modern, manajemen konten visual/video editing, dan strategi branding digital.</p>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Sistem Informasi Manajemen Organisasi</span>
+            <span>Web App &amp; Database</span>
+          </div>
+          <p>Perancangan platform digitalisasi database kader, e-administrasi persuratan, dan pelaporan program kerja.</p>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Transformasi Media &amp; Digitalisasi PC IPNU Kota Bekasi</span>
+            <span>Organisasi &amp; Media</span>
+          </div>
+          <p>Modernisasi publikasi informasi organisasi, dokumentasi visual kreatif, dan gerakan literasi digital pelajar.</p>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Sertifikasi &amp; Rekognisi Organisasi</h2>
+        <div class="item">
+          <div class="item-head">
+            <span>SK &amp; Pengesahan Ketua PC IPNU Kota Bekasi</span>
+            <span>Kepemimpinan Cabang</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Sertifikat Latihan Kader Muda (LAKMUD)</span>
+            <span>Kaderisasi Kepemimpinan Menengah — IPNU</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Sertifikat Masa Kesetiaan Anggota (MAKESTA)</span>
+            <span>Kaderisasi Formal Tingkat Dasar — IPNU</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -3,17 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yusup Kurniawan — Anak IT, Ketua Organisasi &amp; CO Taktis Digital</title>
+    <title>Yusup Kurniawan — Anak IT, Creative Editor, Ketua Organisasi &amp; CO Taktis Digital</title>
     <meta
       name="description"
-      content="Portofolio resmi Yusup Kurniawan — Anak IT, Ketua PC IPNU Kota Bekasi, dan CO @taktis.digital. Menampilkan keahlian IT & organisasi, proyek digital, serta sertifikasi organisasi."
+      content="Portofolio resmi Yusup Kurniawan — Anak IT, Video &amp; Visual Editor, Ketua PC IPNU Kota Bekasi, dan CO @taktis.digital. Menampilkan keahlian IT, editing kreatif, kepemimpinan organisasi, proyek, serta sertifikasi."
     />
-    <meta property="og:title" content="Yusup Kurniawan — Anak IT &amp; Ketua Organisasi" />
+    <link rel="canonical" href="https://yusup27.github.io/portofolio-ucup/" />
+    <meta property="og:title" content="Yusup Kurniawan — Anak IT, Editor &amp; Ketua Organisasi" />
     <meta
       property="og:description"
-      content="Pengembangan teknologi informasi, kepemimpinan Ketua PC IPNU Kota Bekasi, dan CO @taktis.digital."
+      content="Pengembangan teknologi informasi, editing kreatif, kepemimpinan Ketua PC IPNU Kota Bekasi, dan CO @taktis.digital."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yusup27.github.io/portofolio-ucup/" />
+    <meta
+      property="og:image"
+      content="https://yusup27.github.io/portofolio-ucup/assets/images/logo-yk-full.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yusup Kurniawan — Anak IT, Editor &amp; Ketua Organisasi" />
+    <meta
+      name="twitter:description"
+      content="Portofolio IT, Creative Editor, Ketua PC IPNU Kota Bekasi, dan CO @taktis.digital."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yusup27.github.io/portofolio-ucup/assets/images/logo-yk-full.jpg"
+    />
     <meta name="theme-color" content="#070712" />
     <link rel="icon" type="image/png" href="assets/images/logo-yk-mark.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,39 +74,66 @@
 
           <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
             <ul>
-              <li><a class="is-active" href="#top">Beranda</a></li>
-              <li><a href="#about">Tentang</a></li>
-              <li><a href="#skills">Keahlian</a></li>
-              <li><a href="#projects">Proyek</a></li>
-              <li><a href="#certificates">Sertifikat</a></li>
-              <li><a href="#contact">Kontak</a></li>
+              <li><a class="is-active" href="#top" data-i18n="nav_home">Beranda</a></li>
+              <li><a href="#about" data-i18n="nav_about">Tentang</a></li>
+              <li><a href="#skills" data-i18n="nav_skills">Keahlian</a></li>
+              <li><a href="#journey" data-i18n="nav_journey">Perjalanan</a></li>
+              <li><a href="#projects" data-i18n="nav_projects">Proyek</a></li>
+              <li><a href="#certificates" data-i18n="nav_certs">Sertifikat</a></li>
+              <li><a href="#insights" data-i18n="nav_insights">Gagasan</a></li>
+              <li><a href="#contact" data-i18n="nav_contact">Kontak</a></li>
             </ul>
-            <a class="button button-outline nav-cta" href="#contact">
-              Mari Bicara <span aria-hidden="true">→</span>
-            </a>
+
+            <div class="nav-right-controls">
+              <button
+                class="lang-switch"
+                type="button"
+                id="lang-toggle"
+                aria-label="Ganti bahasa Indonesia atau Inggris"
+                title="Switch Language (ID / EN)"
+              >
+                <span class="lang-opt is-active" data-lang-ind="id">ID</span>
+                <span class="lang-sep">/</span>
+                <span class="lang-opt" data-lang-ind="en">EN</span>
+              </button>
+
+              <a class="button button-outline nav-cta" href="#contact">
+                <span data-i18n="nav_cta">Mari Bicara</span> <span aria-hidden="true">→</span>
+              </a>
+            </div>
           </nav>
         </div>
       </header>
 
       <main id="top">
         <!-- Hero Section -->
-        <section class="hero section">
+        <section class="hero section" id="top-hero">
           <div class="container hero-grid">
             <div class="hero-copy reveal">
-              <span class="pill-badge">IT Enthusiast &amp; Organizational Leader</span>
+              <span class="pill-badge" data-i18n="hero_badge">
+                IT Enthusiast • Creative Editor • Organizational Leader
+              </span>
               <h1>
-                Halo, Saya Yusup Kurniawan
-                <span class="hero-gradient-title">Anak IT &amp; Ketua Organisasi</span>
+                <span data-i18n="hero_greeting">Halo, Saya Yusup Kurniawan</span>
+                <span class="hero-gradient-title" data-i18n="hero_role">
+                  Anak IT, Editor &amp; Ketua Organisasi
+                </span>
               </h1>
-              <p class="lead">
-                Memadukan keahlian pengembangan teknologi informasi dengan kepemimpinan sebagai
-                <strong>Ketua PC IPNU Kota Bekasi</strong> serta <strong>CO di @taktis.digital</strong>.
-                Fokus menghadirkan solusi web, sistem digital, dan kolaborasi organisasi yang berdampak nyata.
+              <p class="lead" data-i18n="hero_lead">
+                Memadukan keahlian pengembangan teknologi informasi dan editing kreatif visual/video dengan kepemimpinan
+                sebagai <strong>Ketua PC IPNU Kota Bekasi</strong> serta <strong>CO di @taktis.digital</strong> untuk
+                menghadirkan solusi digital dan gerakan kolaboratif yang berdampak.
               </p>
 
               <div class="hero-actions">
                 <a class="button button-primary" href="#projects">
-                  Lihat Karya <span aria-hidden="true">→</span>
+                  <span data-i18n="hero_btn_work">Lihat Karya</span> <span aria-hidden="true">→</span>
+                </a>
+                <a class="button button-outline" href="cv.html" target="_blank" rel="noopener">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 3V15M12 15L7 10M12 15L17 10M4 17V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span data-i18n="hero_btn_cv">Lihat / Unduh CV</span>
                 </a>
                 <a
                   class="button button-glass"
@@ -98,7 +141,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                     <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="2" />
                     <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2" />
                     <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
@@ -119,16 +162,16 @@
                   <div class="portrait-neon-violet" aria-hidden="true"></div>
                   <img
                     src="assets/images/profile-yusup-cutout.png"
-                    alt="Foto Yusup Kurniawan — Anak IT dan Ketua PC IPNU Kota Bekasi"
+                    alt="Foto Yusup Kurniawan — Anak IT, Editor, dan Ketua PC IPNU Kota Bekasi"
                     width="768"
                     height="768"
                   />
                 </div>
 
                 <div class="hero-script-note" aria-hidden="true">
-                  <span>Tech</span>
-                  <span>Creates</span>
-                  <span>Impact</span>
+                  <span>Code,</span>
+                  <span>Edit &amp;</span>
+                  <span>Lead</span>
                 </div>
 
                 <a
@@ -144,7 +187,7 @@
             </div>
           </div>
 
-          <!-- 4-Card Highlight Strip (Matching Reference Stats Bar) -->
+          <!-- 4-Card Highlight Strip -->
           <div class="container stats-strip reveal">
             <div class="stat-card">
               <div class="stat-icon" aria-hidden="true">
@@ -153,8 +196,8 @@
                 </svg>
               </div>
               <div class="stat-info">
-                <strong>IT &amp; Web Dev</strong>
-                <span>Solusi &amp; Sistem Digital</span>
+                <strong>IT &amp; Editor</strong>
+                <span>Web Dev &amp; Visual Editing</span>
               </div>
             </div>
 
@@ -189,18 +232,22 @@
               </div>
             </a>
 
-            <div class="stat-card">
+            <a
+              class="stat-card stat-card-link"
+              href="https://github.com/Yusup27"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <div class="stat-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="8" r="6" stroke="currentColor" stroke-width="2" />
-                  <path d="M15.477 12.89L17 22L12 19L7 22L8.523 12.89" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.04 17.65 15.97 17.17 15.81 16.72C15.65 16.27 15.39 15.86 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.5 7.13 20.96 5.79 20 4.77C20.45 3.55 20.42 2.2 19.91 1C19.91 1 18.73 0.65 16 2.48C13.71 1.86 11.29 1.86 9 2.48C6.27 0.65 5.09 1 5.09 1C4.58 2.2 4.55 3.55 5 4.77C4.03 5.79 3.49 7.14 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.61 15.89 9.35 16.29 9.19 16.74C9.03 17.19 8.96 17.67 9 18.15V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </div>
               <div class="stat-info">
-                <strong>Tersertifikasi</strong>
-                <span>Kaderisasi &amp; Organisasi</span>
+                <strong>GitHub Profile</strong>
+                <span>github.com/Yusup27 ↗</span>
               </div>
-            </div>
+            </a>
           </div>
         </section>
 
@@ -221,32 +268,35 @@
                 <span class="showcase-pill">Official Brand Identity</span>
                 <p>
                   Filosofi sayap emas sebagai <strong>visi kepemimpinan</strong> dan panah biru sebagai
-                  <strong>progres teknologi digital</strong> yang terus melesat maju.
+                  <strong>progres teknologi &amp; kreativitas digital</strong> yang terus melesat maju.
                 </p>
               </div>
             </div>
 
             <div class="about-copy reveal">
-              <span class="pill-badge">Tentang Saya</span>
-              <h2>Mengubah Ide Menjadi Solusi Digital &amp; Gerakan Kolaboratif</h2>
+              <span class="pill-badge" data-i18n="about_badge">Tentang Saya</span>
+              <h2 data-i18n="about_heading">
+                Sinergi Rekayasa Teknologi, Kreativitas Editing &amp; Kepemimpinan Organisasi
+              </h2>
               <p>
-                Saya adalah <strong>Yusup Kurniawan</strong>, seorang pegiat teknologi informasi (Anak IT) sekaligus
-                pemimpin organisasi yang saat ini mengemban amanah sebagai <strong>Ketua PC IPNU Kota Bekasi</strong>.
-                Bagi saya, teknologi dan organisasi memiliki semangat yang sama: menyusun sistem yang rapi, memberdayakan
-                manusia, dan menghadirkan solusi nyata.
+                Saya adalah <strong>Yusup Kurniawan</strong>, seorang pegiat teknologi informasi (<strong>Anak IT</strong>),
+                <strong>Video &amp; Visual Editor</strong>, sekaligus pemimpin organisasi yang saat ini mengemban amanah sebagai
+                <strong>Ketua PC IPNU Kota Bekasi</strong>. Saya meyakini bahwa kode pemrograman, visual kreatif, dan tata kelola
+                organisasi sama-sama bertujuan menghadirkan dampak yang terarah.
               </p>
               <p>
-                Selain memimpin roda kaderisasi dan jejaring kepemudaan, saya juga berperan sebagai
+                Melalui peran sebagai
                 <strong>CO di <a class="inline-highlight" href="https://www.instagram.com/taktis.digital/" target="_blank" rel="noopener noreferrer">@taktis.digital</a></strong>,
-                mengembangkan produk website, identitas digital, serta strategi kreatif bagi komunitas, organisasi, maupun mitra bisnis.
+                saya aktif merancang website modern, mengelola editing konten video/visual yang menarik, serta mendorong transformasi
+                digital bagi komunitas, organisasi pelajar, maupun mitra brand.
               </p>
 
               <div class="about-mini-features" aria-label="Pilar utama">
                 <div class="mini-feature">
                   <span class="mini-icon" aria-hidden="true">01</span>
                   <div>
-                    <small>Teknologi</small>
-                    <strong>Web &amp; Sistem IT</strong>
+                    <small>Teknologi &amp; Kreatif</small>
+                    <strong>IT Dev &amp; Editor</strong>
                   </div>
                 </div>
 
@@ -275,22 +325,23 @@
           </div>
         </section>
 
-        <!-- Skills Section (IT & Organization) -->
+        <!-- Skills & Tech Stack Section (IT, Editor & Organization) -->
         <section class="section" id="skills">
           <div class="container">
             <div class="section-header-row reveal">
               <div class="section-heading">
-                <span class="pill-badge">Keahlian Saya</span>
-                <h2>Keahlian Bidang IT &amp; Organisasi</h2>
-                <p>
-                  Sinergi kemampuan teknis rekayasa digital dengan kecakapan manajerial dan kepemimpinan organisasi.
+                <span class="pill-badge" data-i18n="skills_badge">Keahlian &amp; Tools</span>
+                <h2 data-i18n="skills_heading">Keahlian IT, Editor &amp; Organisasi</h2>
+                <p data-i18n="skills_sub">
+                  Perpaduan kemampuan teknis pemrograman web, editing video &amp; konten visual, serta kepemimpinan organisasi.
                 </p>
               </div>
 
-              <div class="filter-group" role="tablist" aria-label="Filter kategori keahlian">
-                <button class="filter-pill is-active" type="button" data-skill-filter="all">Semua</button>
-                <button class="filter-pill" type="button" data-skill-filter="it">Bidang IT</button>
-                <button class="filter-pill" type="button" data-skill-filter="org">Organisasi</button>
+              <div class="filter-group" role="group" aria-label="Filter kategori keahlian">
+                <button class="filter-pill is-active" type="button" aria-pressed="true" data-skill-filter="all">Semua</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-skill-filter="it">Bidang IT</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-skill-filter="editor">Editor &amp; Kreatif</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-skill-filter="org">Organisasi</button>
               </div>
             </div>
 
@@ -308,7 +359,7 @@
                 </div>
                 <h3>Web Development</h3>
                 <p>
-                  Membangun website modern, cepat, dan responsif dengan struktur kode HTML5, CSS3, dan JavaScript yang bersih.
+                  Membangun website modern, cepat, dan responsif dengan struktur HTML5, CSS3, JavaScript, serta optimasi performa antarmuka.
                 </p>
               </article>
 
@@ -326,7 +377,7 @@
                 </div>
                 <h3>Sistem Informasi &amp; Data</h3>
                 <p>
-                  Perancangan alur sistem informasi, pengelolaan database anggota, dan digitalisasi tata kelola administrasi.
+                  Perancangan alur sistem informasi berbasis web, strukturisasi database kader/anggota, dan digitalisasi tata kelola administrasi.
                 </p>
               </article>
 
@@ -335,31 +386,49 @@
                 <div class="skill-card-top">
                   <div class="skill-icon" aria-hidden="true">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                      <path d="M12 19L19 12L22 15L15 22L12 19Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-                      <path d="M18 13L16.5 5.5L2 2L5.5 16.5L13 18L18 13Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <span class="domain-tag tag-it">Bidang IT</span>
-                </div>
-                <h3>UI/UX &amp; Digital Branding</h3>
-                <p>
-                  Merancang antarmuka yang intuitif, estetis, dan berfokus pada kenyamanan pengguna di perangkat mobile maupun desktop.
-                </p>
-              </article>
-
-              <!-- IT Skill 4 -->
-              <article class="skill-card reveal" data-skill-category="it">
-                <div class="skill-card-top">
-                  <div class="skill-icon" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
                       <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
                     </svg>
                   </div>
-                  <span class="domain-tag tag-it">CO Digital</span>
+                  <span class="domain-tag tag-it">UI/UX &amp; CO</span>
                 </div>
-                <h3>Strategi Produk Digital</h3>
+                <h3>UI/UX &amp; Strategi Digital</h3>
                 <p>
-                  Mengarahkan perencanaan produk kreatif, kampanye media sosial, dan eksekusi layanan digital bersama tim <strong>@taktis.digital</strong>.
+                  Merancang desain antarmuka produk digital yang intuitif sekaligus mengarahkan eksekusi proyek kreatif sebagai CO <strong>@taktis.digital</strong>.
+                </p>
+              </article>
+
+              <!-- Editor Skill 1 -->
+              <article class="skill-card reveal" data-skill-category="editor">
+                <div class="skill-card-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <rect x="2" y="4" width="15" height="16" rx="2.5" stroke="currentColor" stroke-width="2" />
+                      <path d="M17 9.5L22 7V17L17 14.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <span class="domain-tag tag-editor">Editor</span>
+                </div>
+                <h3>Video &amp; Motion Editor</h3>
+                <p>
+                  Editing video kreatif untuk Reels, konten media sosial, profil kegiatan, serta <em>aftermovie</em> dengan ritme pemotongan, transisi, dan <em>color grading</em> yang rapi.
+                </p>
+              </article>
+
+              <!-- Editor Skill 2 -->
+              <article class="skill-card reveal" data-skill-category="editor">
+                <div class="skill-card-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2" />
+                      <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" />
+                      <path d="M21 15L16 10L5 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <span class="domain-tag tag-editor">Editor Kreatif</span>
+                </div>
+                <h3>Visual &amp; Graphic Editor</h3>
+                <p>
+                  Penyuntingan foto, tata letak poster publikasi, desain <em>carousel</em> edukatif, dan konsistensi identitas visual untuk organisasi maupun klien digital.
                 </p>
               </article>
 
@@ -375,7 +444,7 @@
                 </div>
                 <h3>Kepemimpinan Strategis</h3>
                 <p>
-                  Memimpin arah gerak organisasi sebagai Ketua PC IPNU Kota Bekasi, perumusan kebijakan, dan manajemen kepengurusan.
+                  Memimpin arah kebijakan dan tata kelola kepengurusan tingkat kota sebagai Ketua PC IPNU Kota Bekasi secara kolaboratif dan terukur.
                 </p>
               </article>
 
@@ -389,9 +458,9 @@
                   </div>
                   <span class="domain-tag tag-org">Organisasi</span>
                 </div>
-                <h3>Kaderisasi &amp; SDM</h3>
+                <h3>Kaderisasi &amp; Pengembangan SDM</h3>
                 <p>
-                  Merancang sistem pembinaan berjenjang, fasilitasi pelatihan kepemimpinan, dan pemberdayaan potensi pelajar &amp; pemuda.
+                  Merancang kurikulum pelatihan berjenjang, mentoring anggota, serta pemberdayaan minat teknologi dan kreativitas generasi muda.
                 </p>
               </article>
 
@@ -406,9 +475,9 @@
                   </div>
                   <span class="domain-tag tag-org">Organisasi</span>
                 </div>
-                <h3>Public Speaking &amp; Orasi</h3>
+                <h3>Public Speaking &amp; Persidangan</h3>
                 <p>
-                  Menyampaikan gagasan secara terstruktur, memimpin persidangan, moderasi forum diskusi, serta komunikasi publik lintas audiens.
+                  Komunikasi publik yang persuasif, memimpin jalannya persidangan organisasi, moderasi diskusi strategis, dan penyampaian gagasan.
                 </p>
               </article>
 
@@ -427,8 +496,111 @@
                 </div>
                 <h3>Sinergi &amp; Kemitraan</h3>
                 <p>
-                  Membangun relasi strategis antar organisasi kepemudaan, instansi pendidikan, pemerintah daerah, dan komunitas kreatif.
+                  Membangun kolaborasi lintas lembaga pendidikan, komunitas IT/kreatif, instansi daerah, dan organisasi kepemudaan.
                 </p>
+              </article>
+            </div>
+
+            <!-- Visual Tech Stack & Creative Editor Tools Bar -->
+            <div class="tech-stack-box reveal" aria-label="Teknologi dan Tools Kreatif">
+              <div class="tech-stack-label">
+                <span>Tech Stack &amp; Editor Suite</span>
+                <small>Tools teknis &amp; kreatif yang digunakan dalam pengembangan web serta produksi media</small>
+              </div>
+              <div class="tech-pills">
+                <span class="tech-pill"><i>⚡</i> HTML5</span>
+                <span class="tech-pill"><i>🎨</i> CSS3 Modern</span>
+                <span class="tech-pill"><i>🧩</i> JavaScript (ES6+)</span>
+                <span class="tech-pill"><i>🐍</i> Python</span>
+                <span class="tech-pill"><i>🗄️</i> SQL &amp; Database</span>
+                <span class="tech-pill"><i>🐙</i> Git &amp; GitHub</span>
+                <span class="tech-pill"><i>💻</i> VS Code</span>
+                <span class="tech-pill tech-pill-editor"><i>🎬</i> Video Editing (CapCut / Premiere)</span>
+                <span class="tech-pill tech-pill-editor"><i>✨</i> Motion &amp; Reels Pacing</span>
+                <span class="tech-pill tech-pill-editor"><i>🖌️</i> Canva &amp; Graphic Suite</span>
+                <span class="tech-pill tech-pill-editor"><i>📐</i> Figma UI/UX</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Timeline Journey Section -->
+        <section class="section" id="journey">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="pill-badge" data-i18n="journey_badge">Rekam Jejak</span>
+              <h2 data-i18n="journey_heading">Perjalanan IT, Kreatif &amp; Kepemimpinan</h2>
+              <p>
+                Langkah bertahap yang mempertemukan dunia pemrograman, produksi visual kreatif, dan pengabdian organisasi.
+              </p>
+            </div>
+
+            <div class="journey-timeline">
+              <article class="journey-item reveal">
+                <div class="journey-marker" aria-hidden="true"></div>
+                <div class="journey-card">
+                  <div class="journey-meta">
+                    <span class="journey-tag">Amanah Aktif • Tingkat Kota</span>
+                    <span class="journey-org">PC IPNU Kota Bekasi</span>
+                  </div>
+                  <h3>Ketua Pimpinan Cabang IPNU Kota Bekasi</h3>
+                  <p>
+                    Memimpin koordinasi kepengurusan cabang, mengawal penguatan kaderisasi di tingkat anak cabang dan
+                    komisariat, serta menginisiasi modernisasi media informasi dan literasi digital pelajar se-Kota Bekasi.
+                  </p>
+                </div>
+              </article>
+
+              <article class="journey-item reveal">
+                <div class="journey-marker" aria-hidden="true"></div>
+                <div class="journey-card">
+                  <div class="journey-meta">
+                    <span class="journey-tag">Inisiatif Digital • Aktif</span>
+                    <a
+                      class="journey-org inline-highlight"
+                      href="https://www.instagram.com/taktis.digital/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      @taktis.digital ↗
+                    </a>
+                  </div>
+                  <h3>CO (Chief Officer / Co-Founder) — Taktis Digital</h3>
+                  <p>
+                    Membangun ruang kolaborasi layanan teknologi dan kreatif yang berfokus pada pembuatan website modern,
+                    desain UI/UX, editing video/visual media sosial, serta penguatan branding digital untuk berbagai mitra.
+                  </p>
+                </div>
+              </article>
+
+              <article class="journey-item reveal">
+                <div class="journey-marker" aria-hidden="true"></div>
+                <div class="journey-card">
+                  <div class="journey-meta">
+                    <span class="journey-tag">Teknologi &amp; Media</span>
+                    <span class="journey-org">Web Dev &amp; Creative Editor</span>
+                  </div>
+                  <h3>Pengembangan Web, Sistem Informasi &amp; Produksi Visual</h3>
+                  <p>
+                    Mengembangkan portofolio web interaktif, konsep sistem informasi manajemen organisasi, sekaligus aktif
+                    menjadi editor video dan grafis untuk kebutuhan kampanye digital, dokumentasi acara, serta edukasi kreatif.
+                  </p>
+                </div>
+              </article>
+
+              <article class="journey-item reveal">
+                <div class="journey-marker" aria-hidden="true"></div>
+                <div class="journey-card">
+                  <div class="journey-meta">
+                    <span class="journey-tag">Fondasi Organisasi</span>
+                    <span class="journey-org">Kaderisasi Berjenjang IPNU</span>
+                  </div>
+                  <h3>Kelulusan Kaderisasi Formal MAKESTA &amp; LAKMUD</h3>
+                  <p>
+                    Menempuh proses kaderisasi formal sebagai pijakan nilai kepemimpinan, kemampuan komunikasi publik,
+                    manajemen persidangan, analisis sosial, dan kerja kolektif dalam organisasi pelajar.
+                  </p>
+                </div>
               </article>
             </div>
           </div>
@@ -439,24 +611,25 @@
           <div class="container">
             <div class="section-header-row reveal">
               <div class="section-heading">
-                <span class="pill-badge">Portofolio Karya</span>
-                <h2>Proyek IT &amp; Inisiatif Organisasi</h2>
+                <span class="pill-badge" data-i18n="projects_badge">Portofolio Karya</span>
+                <h2 data-i18n="projects_heading">Proyek IT, Editing &amp; Organisasi</h2>
                 <p>
-                  Berbagai proyek digital dan program strategis yang telah maupun sedang dikembangkan secara berkelanjutan.
+                  Karya nyata dan inisiatif yang telah maupun sedang dikembangkan di ranah kode, visual kreatif, dan organisasi.
                 </p>
               </div>
 
-              <div class="filter-group" role="tablist" aria-label="Filter kategori proyek">
-                <button class="filter-pill is-active" type="button" data-project-filter="all">Semua</button>
-                <button class="filter-pill" type="button" data-project-filter="it">IT &amp; Web</button>
-                <button class="filter-pill" type="button" data-project-filter="taktis">Taktis Digital</button>
-                <button class="filter-pill" type="button" data-project-filter="org">Organisasi</button>
+              <div class="filter-group" role="group" aria-label="Filter kategori proyek">
+                <button class="filter-pill is-active" type="button" aria-pressed="true" data-project-filter="all">Semua</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-project-filter="it">IT &amp; Web</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-project-filter="editor">Editor</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-project-filter="taktis">Taktis Digital</button>
+                <button class="filter-pill" type="button" aria-pressed="false" data-project-filter="org">Organisasi</button>
               </div>
             </div>
 
             <div class="project-grid">
               <!-- Project 1: Taktis Digital -->
-              <article class="project-card reveal" data-project-category="taktis it">
+              <article class="project-card reveal" data-project-category="taktis it editor">
                 <div class="project-thumb">
                   <img
                     src="assets/images/projects/project-taktis.svg"
@@ -469,18 +642,19 @@
                 </div>
                 <div class="project-body">
                   <div class="project-info">
-                    <span class="project-cat">Digital Agency &amp; IT Solution</span>
+                    <span class="project-cat">Digital Agency • Web &amp; Creative</span>
                     <h3>Taktis Digital Ecosystem</h3>
-                    <p>Pengembangan layanan pembuatan website, UI/UX, dan manajemen branding kreatif.</p>
+                    <p>Layanan pembuatan website, UI/UX, editing konten kreatif, dan strategi branding digital.</p>
                   </div>
                   <button
                     class="icon-circle-btn"
                     type="button"
                     aria-label="Lihat detail proyek Taktis Digital"
+                    data-modal-image="assets/images/projects/project-taktis.svg"
                     data-modal-title="Taktis Digital (@taktis.digital)"
                     data-modal-subtitle="Peran: CO (Chief Officer / Co-Founder) • Layanan IT &amp; Kreatif"
-                    data-modal-desc="Taktis Digital adalah inisiatif dan ruang kolaborasi kreatif-teknologi tempat Yusup Kurniawan berperan sebagai CO. Fokus utamanya adalah membantu organisasi, UMKM, komunitas, dan personal brand membangun kehadiran digital yang kuat melalui pembuatan website modern, desain UI/UX, serta strategi konten media sosial yang terukur."
-                    data-modal-tags="Web Development,Digital Strategy,UI/UX Design,Social Media Branding"
+                    data-modal-desc="Taktis Digital adalah inisiatif dan ruang kolaborasi kreatif-teknologi tempat Yusup Kurniawan berperan sebagai CO. Fokus utamanya membantu organisasi, UMKM, komunitas, dan personal brand membangun kehadiran digital yang kuat melalui pembuatan website modern, editing video/visual media sosial, serta desain identitas digital."
+                    data-modal-tags="Web Development,Creative Editing,UI/UX Design,Digital Strategy"
                     data-modal-link="https://www.instagram.com/taktis.digital/"
                     data-modal-link-label="Kunjungi Instagram @taktis.digital ↗"
                   >
@@ -489,7 +663,42 @@
                 </div>
               </article>
 
-              <!-- Project 2: Sistem Informasi Organisasi -->
+              <!-- Project 2: Creative Video & Visual Editing -->
+              <article class="project-card reveal" data-project-category="editor taktis org">
+                <div class="project-thumb">
+                  <img
+                    src="assets/images/projects/project-editor.svg"
+                    alt="Thumbnail Produksi Video dan Visual Editing Kreatif"
+                    width="800"
+                    height="560"
+                    loading="lazy"
+                  />
+                  <span class="project-badge">Creative Editor</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-info">
+                    <span class="project-cat">Video Reels • Motion • Graphic Design</span>
+                    <h3>Produksi &amp; Editing Konten Digital</h3>
+                    <p>Penyuntingan video Reels, aftermovie kegiatan organisasi, dan desain visual publikasi kreatif.</p>
+                  </div>
+                  <button
+                    class="icon-circle-btn"
+                    type="button"
+                    aria-label="Lihat detail Produksi dan Editing Konten Digital"
+                    data-modal-image="assets/images/projects/project-editor.svg"
+                    data-modal-title="Produksi &amp; Editing Konten Visual / Video"
+                    data-modal-subtitle="Peran: Video &amp; Visual Editor"
+                    data-modal-desc="Penggarapan produksi konten kreatif mulai dari pemotongan ritme video (video cutting &amp; pacing), transisi dinamis, color grading, penyusunan tipografi visual, hingga desain poster dan carousel media sosial untuk memperkuat daya tarik pesan organisasi maupun kampanye @taktis.digital."
+                    data-modal-tags="Video Editing,Reels &amp; Short-Form,Color Grading,Visual Branding"
+                    data-modal-link="https://www.instagram.com/taktis.digital/"
+                    data-modal-link-label="Lihat Karya Kreatif di @taktis.digital ↗"
+                  >
+                    →
+                  </button>
+                </div>
+              </article>
+
+              <!-- Project 3: Sistem Informasi Organisasi -->
               <article class="project-card reveal" data-project-category="it org">
                 <div class="project-thumb">
                   <img
@@ -505,15 +714,16 @@
                   <div class="project-info">
                     <span class="project-cat">Web App &amp; Database</span>
                     <h3>Sistem Informasi Organisasi</h3>
-                    <p>Digitalisasi database kader, e-administrasi surat, dan pemantauan program cabang.</p>
+                    <p>Digitalisasi database kader, e-administrasi surat, dan pemantauan program cabang berbasis web.</p>
                   </div>
                   <button
                     class="icon-circle-btn"
                     type="button"
                     aria-label="Lihat detail Sistem Informasi Organisasi"
+                    data-modal-image="assets/images/projects/project-system.svg"
                     data-modal-title="Sistem Informasi Manajemen Organisasi"
                     data-modal-subtitle="Rekayasa Sistem Informasi • Digitalisasi Tata Kelola"
-                    data-modal-desc="Pengembangan sistem informasi berbasis web yang dirancang untuk memodernisasi pendataan anggota/kader, pengarsipan surat keputusan dan administrasi organisasi, serta pelaporan rekam jejak pelatihan berjenjang agar lebih terstruktur, akurat, dan mudah diakses pengurus."
+                    data-modal-desc="Perancangan sistem informasi berbasis web untuk memodernisasi pendataan anggota/kader, pengarsipan surat keputusan dan administrasi organisasi, serta pelaporan rekam jejak sertifikasi kaderisasi agar terpusat dan akurat."
                     data-modal-tags="Sistem Informasi,Database Kader,E-Administrasi,Dashboard Web"
                   >
                     →
@@ -521,8 +731,8 @@
                 </div>
               </article>
 
-              <!-- Project 3: Portal & Program PC IPNU Kota Bekasi -->
-              <article class="project-card reveal" data-project-category="org">
+              <!-- Project 4: Portal & Program PC IPNU Kota Bekasi -->
+              <article class="project-card reveal" data-project-category="org editor">
                 <div class="project-thumb">
                   <img
                     src="assets/images/projects/project-company.svg"
@@ -536,24 +746,25 @@
                 <div class="project-body">
                   <div class="project-info">
                     <span class="project-cat">Kepemimpinan &amp; Media Organisasi</span>
-                    <h3>Transformasi Digital PC IPNU</h3>
-                    <p>Penguatan ekosistem media, literasi teknologi pelajar, dan sinergi program Kota Bekasi.</p>
+                    <h3>Transformasi Media PC IPNU</h3>
+                    <p>Penguatan ekosistem publikasi, literasi teknologi pelajar, dan sinergi program Kota Bekasi.</p>
                   </div>
                   <button
                     class="icon-circle-btn"
                     type="button"
-                    aria-label="Lihat detail Transformasi Digital PC IPNU Kota Bekasi"
-                    data-modal-title="Transformasi Digital &amp; Kaderisasi PC IPNU Kota Bekasi"
+                    aria-label="Lihat detail Transformasi Media PC IPNU Kota Bekasi"
+                    data-modal-image="assets/images/projects/project-company.svg"
+                    data-modal-title="Transformasi Media &amp; Kaderisasi PC IPNU Kota Bekasi"
                     data-modal-subtitle="Peran: Ketua PC IPNU Kota Bekasi"
-                    data-modal-desc="Program strategis di tingkat Pimpinan Cabang IPNU Kota Bekasi yang mengintegrasikan penguatan kaderisasi formal dengan literasi digital pelajar, pengelolaan publikasi informasi organisasi yang modern, serta kolaborasi lintas pimpinan anak cabang dan komisariat."
-                    data-modal-tags="Kepemimpinan,Kaderisasi Pelajar,Media Organisasi,Kolaborasi Daerah"
+                    data-modal-desc="Inisiatif strategis di tingkat Pimpinan Cabang IPNU Kota Bekasi yang mengintegrasikan penguatan kaderisasi formal dengan literasi teknologi dan kreatif pelajar, pengelolaan publikasi media organisasi yang modern, serta sinergi lintas pimpinan anak cabang."
+                    data-modal-tags="Kepemimpinan,Kaderisasi Pelajar,Media Kreatif,Kolaborasi Daerah"
                   >
                     →
                   </button>
                 </div>
               </article>
 
-              <!-- Project 4: Personal Portfolio Web -->
+              <!-- Project 5: Personal Portfolio Web (Live + GitHub Repo) -->
               <article class="project-card reveal" data-project-category="it">
                 <div class="project-thumb">
                   <img
@@ -563,22 +774,60 @@
                     height="560"
                     loading="lazy"
                   />
-                  <span class="project-badge">Front-End Web</span>
+                  <span class="project-badge">Live &amp; Open Source</span>
                 </div>
                 <div class="project-body">
                   <div class="project-info">
-                    <span class="project-cat">HTML5 • CSS3 • JavaScript</span>
-                    <h3>Web Portofolio Interaktif</h3>
-                    <p>Platform personal branding bertema dark-violet untuk menampilkan karya IT &amp; kepemimpinan.</p>
+                    <span class="project-cat">HTML5 • CSS3 • Vanilla JS</span>
+                    <h3>Web Portofolio Dark-Violet YK</h3>
+                    <p>Website personal branding responsif dwibahasa dengan integrasi identitas emas YK &amp; CV PDF.</p>
                   </div>
                   <button
                     class="icon-circle-btn"
                     type="button"
-                    aria-label="Lihat detail Web Portofolio Interaktif"
-                    data-modal-title="Website Personal Branding &amp; Portofolio"
-                    data-modal-subtitle="Front-End Development • Responsive Dark UI"
-                    data-modal-desc="Website portofolio satu halaman (single-page) dengan arsitektur HTML5 semantik, CSS3 modern bertema dark-violet, dan vanilla JavaScript yang ringan serta aksesibel untuk merangkum identitas Anak IT, Ketua Organisasi, dan CO @taktis.digital."
-                    data-modal-tags="HTML5,CSS3 Custom Design,Vanilla JS,Responsive UI"
+                    aria-label="Lihat detail Web Portofolio Dark-Violet YK"
+                    data-modal-image="assets/images/logo-yk-full.jpg"
+                    data-modal-title="Website Personal Branding &amp; Portofolio YK"
+                    data-modal-subtitle="Front-End Web Development • GitHub Pages"
+                    data-modal-desc="Website portofolio resmi Yusup Kurniawan yang dibangun tanpa ketergantungan framework berat, mengusung desain dark-violet neon, filter interaktif, sistem dwibahasa (ID/EN), halaman CV siap cetak PDF, dan terhubung langsung ke repositori GitHub."
+                    data-modal-tags="HTML5,CSS3 Custom UI,Vanilla JS,GitHub Pages"
+                    data-modal-link="https://github.com/Yusup27/portofolio-ucup"
+                    data-modal-link-label="Lihat Source Code di GitHub ↗"
+                  >
+                    →
+                  </button>
+                </div>
+              </article>
+
+              <!-- Project 6: Workspace & Digital Exploration on GitHub -->
+              <article class="project-card reveal" data-project-category="it">
+                <div class="project-thumb">
+                  <img
+                    src="assets/images/about-workspace.svg"
+                    alt="Thumbnail Eksplorasi Kode dan Repositori GitHub Yusup27"
+                    width="720"
+                    height="540"
+                    loading="lazy"
+                  />
+                  <span class="project-badge">GitHub @Yusup27</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-info">
+                    <span class="project-cat">Code Repository &amp; Web Lab</span>
+                    <h3>Eksplorasi Kode &amp; Proyek GitHub</h3>
+                    <p>Dokumentasi repositori pemrograman, eksperimen antarmuka web, dan pengembangan solusi digital.</p>
+                  </div>
+                  <button
+                    class="icon-circle-btn"
+                    type="button"
+                    aria-label="Lihat detail Eksplorasi Kode GitHub"
+                    data-modal-image="assets/images/about-workspace.svg"
+                    data-modal-title="Repositori &amp; Eksplorasi Kode (@Yusup27)"
+                    data-modal-subtitle="GitHub Profile • Software &amp; Web Development"
+                    data-modal-desc="Ruang dokumentasi kode sumber dan eksperimen pengembangan aplikasi web milik Yusup Kurniawan di GitHub, menjadi fondasi kolaborasi teknis dan pembelajaran rekayasa perangkat lunak berkelanjutan."
+                    data-modal-tags="Git,GitHub,Web Engineering,Open Collaboration"
+                    data-modal-link="https://github.com/Yusup27"
+                    data-modal-link-label="Buka Profil GitHub Yusup27 ↗"
                   >
                     →
                   </button>
@@ -593,29 +842,47 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Eksplor Karya di @taktis.digital <span aria-hidden="true">→</span>
+                Eksplor Karya Kreatif di @taktis.digital <span aria-hidden="true">→</span>
+              </a>
+              <a
+                class="button button-outline"
+                href="https://github.com/Yusup27"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat Repositori GitHub <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
         </section>
 
-        <!-- Organizational Certificates Section (Matching 3-Column Reference Section) -->
+        <!-- Organizational Certificates Section (With Visual Preview in Modal) -->
         <section class="section" id="certificates">
           <div class="container">
             <div class="section-heading reveal">
-              <span class="pill-badge">Sertifikasi &amp; Rekognisi</span>
-              <h2>Sertifikat &amp; Amanah Organisasi</h2>
+              <span class="pill-badge" data-i18n="certs_badge">Sertifikasi &amp; Rekognisi</span>
+              <h2 data-i18n="certs_heading">Sertifikat &amp; Amanah Organisasi</h2>
               <p>
-                Rekam jejak sertifikasi kaderisasi berjenjang, pelatihan kepemimpinan, serta pengesahan amanah organisasi.
+                Rekam jejak sertifikasi kaderisasi formal, pelatihan kepemimpinan, dan pengesahan amanah cabang (klik
+                <strong>Preview</strong> untuk melihat tampilan sertifikat).
               </p>
             </div>
 
             <div class="cert-grid">
               <!-- Certificate 1 -->
               <article class="cert-card reveal">
+                <div class="cert-preview-mini">
+                  <img
+                    src="assets/images/certificates/cert-makesta.svg"
+                    alt="Preview Sertifikat MAKESTA Yusup Kurniawan"
+                    width="800"
+                    height="520"
+                    loading="lazy"
+                  />
+                </div>
                 <div class="cert-header">
                   <div class="cert-emblem" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                       <path d="M12 15C15.866 15 19 11.866 19 8C19 4.13401 15.866 1 12 1C8.13401 1 5 4.13401 5 8C5 11.866 8.13401 15 12 15Z" stroke="currentColor" stroke-width="2" />
                       <path d="M8.21 13.89L7 23L12 20L17 23L15.79 13.88" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
@@ -636,21 +903,31 @@
                   <button
                     class="cert-detail-btn"
                     type="button"
+                    data-modal-image="assets/images/certificates/cert-makesta.svg"
                     data-modal-title="Sertifikat Kaderisasi — MAKESTA"
                     data-modal-subtitle="Diterbitkan oleh Ikatan Pelajar Nahdlatul Ulama (IPNU)"
-                    data-modal-desc="Sertifikat kelulusan jenjang kaderisasi pertama (Masa Kesetiaan Anggota) di lingkungan IPNU yang mencakup materi ke-NU-an, ke-IPNU-an, kepemimpinan dasar, wawasan kebangsaan, dan pengantar kerja sama tim organisasi."
+                    data-modal-desc="Sertifikat kelulusan jenjang kaderisasi pertama (Masa Kesetiaan Anggota) di lingkungan IPNU yang mencakup materi ke-NU-an, ke-IPNU-an, kepemimpinan dasar, wawasan kebangsaan, dan pengantar kerja kolektif organisasi."
                     data-modal-tags="MAKESTA,Kaderisasi Dasar,IPNU,Kepemimpinan Pelajar"
                   >
-                    Detail
+                    Preview
                   </button>
                 </div>
               </article>
 
               <!-- Certificate 2 -->
               <article class="cert-card reveal">
+                <div class="cert-preview-mini">
+                  <img
+                    src="assets/images/certificates/cert-lakmud.svg"
+                    alt="Preview Sertifikat LAKMUD Yusup Kurniawan"
+                    width="800"
+                    height="520"
+                    loading="lazy"
+                  />
+                </div>
                 <div class="cert-header">
                   <div class="cert-emblem" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                       <path d="M9 12L11 14L15 10M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </div>
@@ -670,21 +947,31 @@
                   <button
                     class="cert-detail-btn"
                     type="button"
+                    data-modal-image="assets/images/certificates/cert-lakmud.svg"
                     data-modal-title="Sertifikat Kepemimpinan — LAKMUD"
                     data-modal-subtitle="Diterbitkan oleh Ikatan Pelajar Nahdlatul Ulama (IPNU)"
-                    data-modal-desc="Sertifikasi jenjang kaderisasi menengah (Latihan Kader Muda) yang menitikberatkan pada kemampuan merancang program strategis, manajemen konflik dan organisasi, teknik persidangan, networking, serta kepemimpinan transformatif."
+                    data-modal-desc="Sertifikasi jenjang kaderisasi menengah (Latihan Kader Muda) yang menitikberatkan pada kemampuan merancang program strategis, manajemen organisasi, teknik persidangan, networking, serta kepemimpinan transformatif."
                     data-modal-tags="LAKMUD,Manajemen Organisasi,Analisis Sosial,Leadership"
                   >
-                    Detail
+                    Preview
                   </button>
                 </div>
               </article>
 
               <!-- Certificate 3 -->
               <article class="cert-card reveal">
+                <div class="cert-preview-mini">
+                  <img
+                    src="assets/images/certificates/cert-sk-ketua.svg"
+                    alt="Preview SK dan Pengesahan Ketua PC IPNU Kota Bekasi"
+                    width="800"
+                    height="520"
+                    loading="lazy"
+                  />
+                </div>
                 <div class="cert-header">
                   <div class="cert-emblem" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                       <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
                       <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
@@ -695,7 +982,7 @@
                   </div>
                 </div>
                 <p class="cert-desc">
-                  Pengesahan resmi amanah kepemimpinan sebagai <strong>Ketua PC IPNU Kota Bekasi</strong> beserta partisipasi aktif dalam forum pimpinan &amp; literasi digital organisasi.
+                  Pengesahan resmi amanah kepemimpinan sebagai <strong>Ketua PC IPNU Kota Bekasi</strong> beserta dedikasi dalam forum pimpinan &amp; digitalisasi pelajar.
                 </p>
                 <div class="cert-footer">
                   <div>
@@ -705,14 +992,95 @@
                   <button
                     class="cert-detail-btn"
                     type="button"
+                    data-modal-image="assets/images/certificates/cert-sk-ketua.svg"
                     data-modal-title="SK &amp; Rekognisi Ketua PC IPNU Kota Bekasi"
                     data-modal-subtitle="Pimpinan Cabang Ikatan Pelajar Nahdlatul Ulama Kota Bekasi"
-                    data-modal-desc="Bukti pengesahan kepengurusan dan dedikasi kepemimpinan sebagai Ketua PC IPNU Kota Bekasi dalam mengoordinasikan jajaran pengurus cabang, anak cabang, lembaga/badan semi otonom, serta kolaborasi program digitalisasi pelajar di Kota Bekasi."
+                    data-modal-desc="Bukti pengesahan kepengurusan dan amanah kepemimpinan sebagai Ketua PC IPNU Kota Bekasi dalam mengoordinasikan jajaran pengurus cabang, anak cabang, lembaga/badan semi otonom, serta kolaborasi program digitalisasi pelajar di Kota Bekasi."
                     data-modal-tags="Ketua PC IPNU,Kota Bekasi,Kepemimpinan Cabang,Organisasi Kepemudaan"
                   >
-                    Detail
+                    Preview
                   </button>
                 </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Insights / Articles & Perspectives Section -->
+        <section class="section" id="insights">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="pill-badge" data-i18n="insights_badge">Gagasan &amp; Catatan</span>
+              <h2 data-i18n="insights_heading">Perspektif IT, Kreatif &amp; Kepemimpinan</h2>
+              <p>
+                Ruang berbagi pemikiran seputar transformasi digital organisasi, kekuatan storytelling visual, dan kepemimpinan muda.
+              </p>
+            </div>
+
+            <div class="insights-grid">
+              <article class="insight-card reveal">
+                <div class="insight-meta">
+                  <span class="domain-tag tag-it">IT &amp; Organisasi</span>
+                  <span>Catatan Strategis</span>
+                </div>
+                <h3>Mengapa Organisasi Pelajar Membutuhkan Sistem Informasi Terpadu?</h3>
+                <p>
+                  Pendataan kader yang rapi dan e-administrasi bukan sekadar pelengkap, melainkan fondasi keberlanjutan regenerasi organisasi di era digital.
+                </p>
+                <button
+                  class="insight-read-btn"
+                  type="button"
+                  data-modal-title="Mengapa Organisasi Pelajar Membutuhkan Sistem Informasi Terpadu?"
+                  data-modal-subtitle="Gagasan • IT &amp; Transformasi Organisasi"
+                  data-modal-desc="Banyak organisasi kepemudaan memiliki program kaderisasi yang masif namun kehilangan jejak potensi anggotanya ketika pergantian kepengurusan terjadi. Dengan mengadopsi sistem informasi berbasis web, data alumni MAKESTA/LAKMUD, minat keahlian kader, hingga arsip persuratan dapat dikelola secara berkelanjutan sehingga keputusan strategis organisasi selalu berbasis data nyata."
+                  data-modal-tags="Sistem Informasi,Database Kader,Transformasi Digital,IPNU"
+                >
+                  Baca Gagasan →
+                </button>
+              </article>
+
+              <article class="insight-card reveal">
+                <div class="insight-meta">
+                  <span class="domain-tag tag-editor">Editor &amp; Media</span>
+                  <span>Kreatif Digital</span>
+                </div>
+                <h3>Peran Video Editing &amp; Visual Storytelling di Era Media Sosial</h3>
+                <p>
+                  Pesan yang baik membutuhkan kemasan visual yang tepat—bagaimana ritme video singkat dan desain konsisten membangun kepercayaan audiens.
+                </p>
+                <button
+                  class="insight-read-btn"
+                  type="button"
+                  data-modal-title="Peran Video Editing &amp; Visual Storytelling di Era Media Sosial"
+                  data-modal-subtitle="Gagasan • Creative Editor &amp; CO @taktis.digital"
+                  data-modal-desc="Di tengah arus informasi cepat, tiga detik pertama sebuah video maupun kerapian tata letak visual menentukan apakah pesan sebuah gerakan atau brand akan diperhatikan. Sebagai editor kreatif sekaligus CO di @taktis.digital, memadukan ritme editing yang dinamis, komposisi warna yang berkarakter, dan narasi yang jujur adalah kunci mengubah penonton biasa menjadi kolaborator."
+                  data-modal-tags="Video Editing,Visual Storytelling,@taktis.digital,Social Media"
+                  data-modal-link="https://www.instagram.com/taktis.digital/"
+                  data-modal-link-label="Lihat Eksekusi Visual di @taktis.digital ↗"
+                >
+                  Baca Gagasan →
+                </button>
+              </article>
+
+              <article class="insight-card reveal">
+                <div class="insight-meta">
+                  <span class="domain-tag tag-org">Kepemimpinan</span>
+                  <span>Refleksi Gerakan</span>
+                </div>
+                <h3>Kepemimpinan Kolaboratif: Merawat Tradisi Sambil Merangkul Inovasi</h3>
+                <p>
+                  Memimpin organisasi di tingkat kota menuntut keseimbangan antara menjaga nilai dasar kaderisasi dan membuka ruang inovasi kreatif baru.
+                </p>
+                <button
+                  class="insight-read-btn"
+                  type="button"
+                  data-modal-title="Kepemimpinan Kolaboratif: Merawat Tradisi Sambil Merangkul Inovasi"
+                  data-modal-subtitle="Gagasan • Ketua PC IPNU Kota Bekasi"
+                  data-modal-desc="Kepemimpinan bukan tentang berjalan paling depan sendirian, melainkan memastikan setiap bidang memiliki ruang bertumbuh. Ketika nilai kaderisasi dipadukan dengan literasi teknologi, desain kreatif, dan kolaborasi terbuka lintas komunitas, organisasi pelajar mampu hadir relevan menjawab tantangan zamannya."
+                  data-modal-tags="Leadership,PC IPNU Kota Bekasi,Kolaborasi,Inovasi Pelajar"
+                >
+                  Baca Gagasan →
+                </button>
               </article>
             </div>
           </div>
@@ -722,11 +1090,11 @@
         <section class="section contact-section" id="contact">
           <div class="container contact-grid">
             <div class="contact-copy reveal">
-              <span class="pill-badge">Hubungi Saya</span>
-              <h2>Mari Bekerja Sama &amp; Berkolaborasi</h2>
+              <span class="pill-badge" data-i18n="contact_badge">Hubungi Saya</span>
+              <h2 data-i18n="contact_heading">Mari Bekerja Sama &amp; Berkolaborasi</h2>
               <p>
-                Punya rencana membangun website, mengembangkan sistem informasi, berkolaborasi bersama
-                <strong>@taktis.digital</strong>, atau menjalin sinergi program organisasi? Silakan terhubung langsung!
+                Butuh pengembangan website, jasa editing video &amp; visual kreatif bersama
+                <strong>@taktis.digital</strong>, atau ingin menjalin sinergi program kepemudaan &amp; organisasi? Mari terhubung!
               </p>
 
               <ul class="contact-info-list">
@@ -753,12 +1121,29 @@
                 <li>
                   <span class="contact-icon" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                      <path d="M16 21V19C16 16.79 14.21 15 12 15H5C2.79 15 1 16.79 1 19V21M8.5 11C10.71 11 12.5 9.21 12.5 7C12.5 4.79 10.71 3 8.5 3C6.29 3 4.5 4.79 4.5 7C4.5 9.21 6.29 11 8.5 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.04 17.65 15.97 17.17 15.81 16.72C15.65 16.27 15.39 15.86 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.5 7.13 20.96 5.79 20 4.77C20.45 3.55 20.42 2.2 19.91 1C19.91 1 18.73 0.65 16 2.48C13.71 1.86 11.29 1.86 9 2.48C6.27 0.65 5.09 1 5.09 1C4.58 2.2 4.55 3.55 5 4.77C4.03 5.79 3.49 7.14 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.61 15.89 9.35 16.29 9.19 16.74C9.03 17.19 8.96 17.67 9 18.15V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div>
-                    <small>Amanah Organisasi</small>
-                    <strong>Ketua PC IPNU Kota Bekasi</strong>
+                    <small>GitHub &amp; Kode Sumber</small>
+                    <a href="https://github.com/Yusup27" target="_blank" rel="noopener noreferrer">
+                      github.com/Yusup27 ↗
+                    </a>
+                  </div>
+                </li>
+
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                      <path d="M14 2V8H20M16 13H8M16 17H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <small>Dokumen Ringkasan</small>
+                    <a href="cv.html" target="_blank" rel="noopener">
+                      Lihat / Unduh CV Profesional (PDF) ↗
+                    </a>
                   </div>
                 </li>
 
@@ -770,8 +1155,8 @@
                     </svg>
                   </span>
                   <div>
-                    <small>Domisili Aktivitas</small>
-                    <strong>Kota Bekasi, Jawa Barat, Indonesia</strong>
+                    <small>Amanah &amp; Domisili</small>
+                    <strong>Ketua PC IPNU Kota Bekasi • Jawa Barat</strong>
                   </div>
                 </li>
               </ul>
@@ -784,20 +1169,30 @@
                   type="text"
                   id="sender-name"
                   name="name"
-                  placeholder="Nama Lengkap Anda"
+                  placeholder="Nama Lengkap / Instansi Anda"
                   required
                 />
               </div>
 
               <div class="form-field">
-                <label class="sr-only" for="sender-contact">Email atau Instagram Anda</label>
+                <label class="sr-only" for="sender-contact">Kontak Anda</label>
                 <input
                   type="text"
                   id="sender-contact"
                   name="contact"
-                  placeholder="Email atau Username Instagram Anda"
+                  placeholder="Nomor WhatsApp / Email / Instagram Anda"
                   required
                 />
+              </div>
+
+              <div class="form-field">
+                <label class="sr-only" for="sender-topic">Topik Kolaborasi</label>
+                <select id="sender-topic" name="topic">
+                  <option value="Pembuatan Website / Sistem IT">Pembuatan Website / Sistem IT</option>
+                  <option value="Jasa Video & Visual Editing">Jasa Video &amp; Visual Editing</option>
+                  <option value="Kolaborasi Taktis Digital">Kolaborasi @taktis.digital</option>
+                  <option value="Sinergi Organisasi / Undangan Forum">Sinergi Organisasi / Undangan Forum</option>
+                </select>
               </div>
 
               <div class="form-field">
@@ -806,15 +1201,20 @@
                   id="sender-message"
                   name="message"
                   rows="4"
-                  placeholder="Ceritakan kebutuhan proyek IT, website, atau kolaborasi organisasi Anda..."
+                  placeholder="Ceritakan detail kebutuhan proyek IT, editing kreatif, atau agenda kolaborasi Anda..."
                   required
                 ></textarea>
               </div>
 
               <div class="form-actions">
-                <button class="button button-primary" type="submit">
-                  Kirim Pesan via @taktis.digital <span aria-hidden="true">→</span>
-                </button>
+                <div class="form-btn-row">
+                  <button class="button button-primary" type="submit" data-send-mode="ig">
+                    DM via @taktis.digital <span aria-hidden="true">→</span>
+                  </button>
+                  <button class="button button-outline" type="button" id="send-email-btn">
+                    Kirim via Email <span aria-hidden="true">✉</span>
+                  </button>
+                </div>
                 <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
               </div>
             </form>
@@ -822,7 +1222,7 @@
         </section>
       </main>
 
-      <!-- Footer (4 Columns Matching Reference) -->
+      <!-- Footer -->
       <footer class="site-footer">
         <div class="container footer-grid">
           <div class="footer-brand-col">
@@ -835,7 +1235,7 @@
                 <span class="brand-subtext">VISION • LEADERSHIP • PROGRESS</span>
               </span>
             </a>
-            <p class="footer-tagline">Anak IT • Ketua PC IPNU Kota Bekasi • CO @taktis.digital</p>
+            <p class="footer-tagline">Anak IT • Creative Editor • Ketua PC IPNU Kota Bekasi • CO @taktis.digital</p>
             <div class="social-row">
               <a
                 class="social-btn"
@@ -843,7 +1243,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram Taktis Digital (@taktis.digital)"
-                title="@taktis.digital"
+                title="Instagram @taktis.digital"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="2" />
@@ -851,15 +1251,22 @@
                   <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
                 </svg>
               </a>
-              <a class="social-btn" href="#projects" aria-label="Lihat Proyek IT" title="Proyek IT">
+              <a
+                class="social-btn"
+                href="https://github.com/Yusup27"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Profil GitHub Yusup27"
+                title="GitHub Yusup27"
+              >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M16 18L22 12L16 6M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.04 17.65 15.97 17.17 15.81 16.72C15.65 16.27 15.39 15.86 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.5 7.13 20.96 5.79 20 4.77C20.45 3.55 20.42 2.2 19.91 1C19.91 1 18.73 0.65 16 2.48C13.71 1.86 11.29 1.86 9 2.48C6.27 0.65 5.09 1 5.09 1C4.58 2.2 4.55 3.55 5 4.77C4.03 5.79 3.49 7.14 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.61 15.89 9.35 16.29 9.19 16.74C9.03 17.19 8.96 17.67 9 18.15V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </a>
-              <a class="social-btn" href="#certificates" aria-label="Sertifikat Organisasi" title="Sertifikat">
+              <a class="social-btn" href="cv.html" target="_blank" rel="noopener" aria-label="Unduh CV PDF" title="Lihat CV PDF">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <circle cx="12" cy="8" r="6" stroke="currentColor" stroke-width="2" />
-                  <path d="M15.5 13L17 22L12 19L7 22L8.5 13" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M14 2V8H20" stroke="currentColor" stroke-width="2" />
                 </svg>
               </a>
             </div>
@@ -870,30 +1277,32 @@
             <ul>
               <li><a href="#top">Beranda</a></li>
               <li><a href="#about">Tentang Saya</a></li>
-              <li><a href="#skills">Keahlian IT &amp; Organisasi</a></li>
+              <li><a href="#skills">Keahlian &amp; Editor</a></li>
+              <li><a href="#journey">Timeline Perjalanan</a></li>
               <li><a href="#projects">Proyek</a></li>
               <li><a href="#certificates">Sertifikat</a></li>
-              <li><a href="#contact">Kontak</a></li>
+              <li><a href="#insights">Gagasan</a></li>
             </ul>
           </div>
 
           <div class="footer-links-col">
-            <h3>Fokus &amp; Peran</h3>
+            <h3>Layanan &amp; Peran</h3>
             <ul>
               <li><a href="#skills">Web &amp; Sistem Informasi</a></li>
-              <li><a href="#skills">UI/UX &amp; Digital Branding</a></li>
-              <li><a href="#about">Ketua PC IPNU Kota Bekasi</a></li>
+              <li><a href="#skills">Video &amp; Visual Editing</a></li>
+              <li><a href="#journey">Ketua PC IPNU Kota Bekasi</a></li>
               <li>
                 <a href="https://www.instagram.com/taktis.digital/" target="_blank" rel="noopener noreferrer">
                   CO @taktis.digital
                 </a>
               </li>
+              <li><a href="cv.html" target="_blank" rel="noopener">CV Profesional (PDF)</a></li>
             </ul>
           </div>
 
           <div class="footer-cta-col">
             <h3>Taktis Digital</h3>
-            <p>Terhubung langsung dengan tim kreatif &amp; solusi teknologi bersama saya sebagai CO.</p>
+            <p>Solusi website, editing konten kreatif, dan strategi digital bersama saya sebagai CO.</p>
             <a
               class="footer-ig-box"
               href="https://www.instagram.com/taktis.digital/"
@@ -909,7 +1318,7 @@
         <div class="container footer-bottom">
           <p>© <span data-year></span> Yusup Kurniawan. Seluruh hak cipta dilindungi.</p>
           <div class="footer-bottom-links">
-            <span>Anak IT &amp; Ketua Organisasi</span>
+            <span>IT • Editor • Ketua Organisasi</span>
             <span>•</span>
             <a href="https://www.instagram.com/taktis.digital/" target="_blank" rel="noopener noreferrer">
               CO @taktis.digital
@@ -919,10 +1328,24 @@
       </footer>
     </div>
 
-    <!-- Accessible Detail Modal for Projects & Certificates -->
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke bagian atas" hidden>
+      ↑
+    </button>
+
+    <!-- Accessible Detail & Preview Modal for Projects, Certificates & Insights -->
     <div class="modal-backdrop" id="detail-modal" hidden aria-hidden="true">
       <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <button class="modal-close" type="button" id="modal-close-btn" aria-label="Tutup detail">✕</button>
+        <div class="modal-media" id="modal-media" hidden>
+          <img
+            id="modal-img"
+            src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+            alt="Preview"
+            width="800"
+            height="520"
+          />
+        </div>
         <span class="pill-badge" id="modal-subtitle">Detail</span>
         <h3 id="modal-title">Judul</h3>
         <p id="modal-desc"></p>
