@@ -681,14 +681,14 @@ body {
 
 .pf-contact-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 8px 14px;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 6px 12px;
 }
 
 .pf-contact-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
 }
 
 .pf-contact-icon {
@@ -696,9 +696,9 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
+  width: 25px;
+  height: 25px;
+  border-radius: 7px;
   background: rgba(124, 58, 237, 0.22);
   border: 1px solid rgba(167, 139, 250, 0.35);
   color: var(--violet-300);
@@ -706,15 +706,15 @@ body {
 
 .pf-contact-text small {
   display: block;
-  font-size: 0.63rem;
+  font-size: 0.6rem;
   line-height: 1.1;
   color: var(--text-400);
 }
 
 .pf-contact-text strong {
   display: block;
-  margin-top: 2px;
-  font-size: 0.74rem;
+  margin-top: 1px;
+  font-size: 0.71rem;
   font-weight: 700;
   color: #ffffff;
 }
@@ -765,11 +765,11 @@ body[data-format="social"] .pf-suite-strip {
 }
 
 body[data-format="social"] .pf-portrait-wrap {
-  height: 242px;
+  height: 226px;
 }
 
 body[data-format="social"] .pf-portrait-img {
-  height: 236px;
+  height: 220px;
 }
 
 body[data-format="social"] .pf-hero-copy h1 {

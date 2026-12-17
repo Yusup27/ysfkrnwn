@@ -1597,7 +1597,8 @@ button {
 
 .social-row {
   display: flex;
-  gap: 0.65rem;
+  flex-wrap: wrap;
+  gap: 0.55rem;
 }
 
 .social-btn {
