@@ -1,0 +1,235 @@
+/* ==========================================================================
+   CV & Profil Profesional — Yusup Kurniawan (cv.html)
+   ========================================================================== */
+
+:root {
+  --ink-900: #0f172a;
+  --ink-700: #334155;
+  --ink-500: #64748b;
+  --violet: #6d28d9;
+  --gold: #b48328;
+  --line: #e2e8f0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem 4rem;
+  font-family: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  background: #090916;
+  color: var(--ink-900);
+  line-height: 1.6;
+}
+
+/* Top Toolbar (Hidden on Print) */
+.toolbar {
+  max-width: 850px;
+  margin: 0 auto 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #161731;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(167, 139, 250, 0.55);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  border-color: transparent;
+  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.4);
+}
+
+/* Printable A4 Sheet */
+.sheet {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 2.75rem 3rem;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.cv-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--ink-900);
+}
+
+.cv-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.cv-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.85rem;
+  letter-spacing: -0.03em;
+  color: var(--ink-900);
+}
+
+.role-line {
+  margin: 0.2rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--violet);
+}
+
+.cv-contact {
+  text-align: right;
+  font-size: 0.82rem;
+  color: var(--ink-700);
+}
+
+.cv-contact div {
+  margin-bottom: 0.2rem;
+}
+
+/* CV Sections */
+.cv-section {
+  margin-top: 1.55rem;
+}
+
+.cv-section h2 {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--violet);
+}
+
+p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-700);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.item {
+  margin-bottom: 0.9rem;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.item-sub {
+  margin-bottom: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+}
+
+.tags li {
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: var(--ink-900);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* Responsive & Print Media Queries */
+@media (max-width: 680px) {
+  .sheet {
+    padding: 1.5rem;
+  }
+
+  .cv-header,
+  .grid-2 {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cv-contact {
+    text-align: left;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .sheet {
+    max-width: 100%;
+    padding: 0.5cm;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

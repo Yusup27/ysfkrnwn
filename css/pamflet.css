@@ -1,0 +1,862 @@
+/* ==========================================================================
+   Pamflet Personal Branding — Yusup Kurniawan (pamflet.html)
+   Supports A4 Print Poster (794x1123) & Social Feed 4:5 (760x950)
+   ========================================================================== */
+
+:root {
+  --bg-950: #06060f;
+  --bg-900: #090917;
+  --bg-850: #0f1024;
+  --surface-800: #13152e;
+  --surface-750: #191b3a;
+  --violet-600: #7c3aed;
+  --violet-500: #8b5cf6;
+  --violet-400: #a78bfa;
+  --violet-300: #ddd6fe;
+  --purple-600: #9333ea;
+  --pink-500: #ec4899;
+  --cyan-400: #38bdf8;
+  --emerald-400: #34d399;
+  --gold-500: #eab308;
+  --gold-400: #fbbf24;
+  --gold-300: #fde68a;
+  --text-100: #f8fafc;
+  --text-200: #e2e8f0;
+  --text-300: #cbd5e1;
+  --text-400: #94a3b8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #05050c;
+  color: var(--text-100);
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1.5rem 1rem 3.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 1. Interactive Toolbar (Hidden on Print & Export) */
+.toolbar {
+  width: min(860px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.4rem;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  background: rgba(19, 21, 46, 0.9);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+.toolbar-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #171936;
+  color: var(--text-100);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.btn:hover {
+  border-color: rgba(167, 139, 250, 0.6);
+  transform: translateY(-1px);
+}
+
+.btn.is-active {
+  background: rgba(124, 58, 237, 0.28);
+  border-color: var(--violet-400);
+  color: #ffffff;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  border-color: transparent;
+  box-shadow: 0 8px 22px rgba(124, 58, 237, 0.42);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #b48328, #eab308);
+  color: #090917;
+  border-color: transparent;
+}
+
+/* 2. Pamphlet Stage Canvas (Default: A4 Poster 794x1123 px) */
+.pamflet-stage {
+  position: relative;
+  width: 794px;
+  height: 1123px;
+  padding: 34px 38px 30px;
+  border-radius: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 86% 12%, rgba(124, 58, 237, 0.32) 0%, transparent 42%),
+    radial-gradient(circle at 12% 30%, rgba(56, 189, 248, 0.15) 0%, transparent 38%),
+    radial-gradient(circle at 84% 78%, rgba(234, 179, 8, 0.14) 0%, transparent 40%),
+    linear-gradient(165deg, #070713 0%, #0b0c1f 48%, #070712 100%);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(167, 139, 250, 0.24);
+}
+
+.pamflet-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(ellipse at 50% 35%, black 35%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 35%, black 35%, transparent 85%);
+}
+
+.top-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #fbbf24 0%, #8b5cf6 48%, #38bdf8 100%);
+}
+
+/* 3. Brand Header */
+.pf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.18);
+}
+
+.pf-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pf-logo-box {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #0d1326;
+  border: 1.5px solid rgba(251, 191, 36, 0.55);
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.18);
+}
+
+.pf-logo-box img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pf-brand-text strong {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+}
+
+.pf-brand-text span {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--gold-400);
+}
+
+.pf-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.18);
+  border: 1px solid rgba(167, 139, 250, 0.38);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--violet-300);
+}
+
+.pf-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--emerald-400);
+  box-shadow: 0 0 10px var(--emerald-400);
+}
+
+/* 4. Hero Section & Portrait Stage */
+.pf-hero {
+  display: grid;
+  grid-template-columns: 1.28fr 0.92fr;
+  align-items: center;
+  gap: 22px;
+  margin-top: 14px;
+}
+
+.pf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.11);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  color: var(--gold-300);
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.pf-hero-copy h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.pf-gradient-role {
+  display: block;
+  margin-top: 6px;
+  font-size: 1.32rem;
+  line-height: 1.22;
+  font-weight: 800;
+  background: linear-gradient(92deg, #c4b5fd 0%, #38bdf8 52%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.pf-lead {
+  margin: 12px 0 14px;
+  font-size: 0.84rem;
+  line-height: 1.58;
+  color: var(--text-300);
+}
+
+.pf-lead strong {
+  color: #ffffff;
+}
+
+.pf-role-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: rgba(22, 24, 52, 0.9);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-100);
+}
+
+.role-chip-gold {
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(180, 131, 40, 0.08));
+  border-color: rgba(251, 191, 36, 0.45);
+  color: var(--gold-300);
+}
+
+.role-chip-violet {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.26), rgba(236, 72, 153, 0.12));
+  border-color: rgba(167, 139, 250, 0.5);
+  color: #f5d0fe;
+}
+
+.pf-portrait-wrap {
+  position: relative;
+  height: 268px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.pf-portrait-backdrop {
+  position: absolute;
+  inset: 18px 12px 0 12px;
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(56, 189, 248, 0.3), transparent 55%),
+    radial-gradient(circle at 75% 30%, rgba(147, 51, 234, 0.48), transparent 60%),
+    linear-gradient(160deg, #1b163c 0%, #0e0f24 100%);
+  border: 1.5px solid rgba(167, 139, 250, 0.42);
+  box-shadow: 0 18px 40px rgba(7, 6, 20, 0.65);
+}
+
+.pf-portrait-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 15px;
+  border: 1px dashed rgba(251, 191, 36, 0.28);
+  pointer-events: none;
+}
+
+.pf-portrait-img {
+  position: relative;
+  z-index: 2;
+  height: 262px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.6));
+}
+
+.pf-script-badge {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  z-index: 3;
+  padding: 4px 12px;
+  border-radius: 10px;
+  background: rgba(11, 12, 30, 0.92);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  font-family: "Caveat", "Segoe Script", cursive;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--cyan-400);
+  transform: rotate(-4deg);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.pf-co-floating {
+  position: absolute;
+  right: 2px;
+  bottom: 10px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(13, 14, 34, 0.94);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+}
+
+.pf-co-floating span {
+  color: var(--gold-400);
+}
+
+/* 5. Three Core Pillars */
+.pf-section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 16px 0 10px;
+}
+
+.pf-section-label h2 {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--violet-300);
+}
+
+.pf-section-line {
+  flex: 1;
+  height: 1px;
+  margin-left: 14px;
+  background: linear-gradient(90deg, rgba(167, 139, 250, 0.35), transparent);
+}
+
+.pf-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+}
+
+.pillar-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 15px 15px 14px;
+  border-radius: 16px;
+  background: linear-gradient(170deg, rgba(25, 27, 58, 0.88) 0%, rgba(14, 15, 35, 0.94) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.pillar-card-it {
+  border-top: 3px solid var(--cyan-400);
+}
+
+.pillar-card-editor {
+  border-top: 3px solid var(--pink-500);
+}
+
+.pillar-card-org {
+  border-top: 3px solid var(--gold-400);
+}
+
+.pillar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pillar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(124, 58, 237, 0.2);
+  color: #ffffff;
+}
+
+.pillar-card-it .pillar-icon {
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--cyan-400);
+}
+
+.pillar-card-editor .pillar-icon {
+  background: rgba(236, 72, 153, 0.16);
+  color: #f472b6;
+}
+
+.pillar-card-org .pillar-icon {
+  background: rgba(251, 191, 36, 0.16);
+  color: var(--gold-400);
+}
+
+.pillar-num {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-300);
+}
+
+.pillar-card h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.pillar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pillar-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.75rem;
+  line-height: 1.42;
+  color: var(--text-300);
+}
+
+.pillar-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 800;
+  color: var(--violet-400);
+}
+
+.pillar-card-it .pillar-list li::before {
+  color: var(--cyan-400);
+}
+
+.pillar-card-editor .pillar-list li::before {
+  color: #f472b6;
+}
+
+.pillar-card-org .pillar-list li::before {
+  color: var(--gold-400);
+}
+
+/* 6. Taktis Digital Spotlight Banner */
+.pf-taktis-banner {
+  margin-top: 14px;
+  padding: 15px 18px;
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: 16px;
+  background:
+    radial-gradient(circle at 92% 20%, rgba(236, 72, 153, 0.24), transparent 45%),
+    linear-gradient(135deg, rgba(46, 16, 101, 0.82) 0%, rgba(19, 17, 44, 0.95) 100%);
+  border: 1px solid rgba(167, 139, 250, 0.38);
+}
+
+.taktis-left-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f472b6;
+}
+
+.pf-taktis-banner h3 {
+  margin: 0 0 5px;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.pf-taktis-banner h3 span {
+  color: var(--gold-400);
+}
+
+.pf-taktis-banner p {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.48;
+  color: var(--text-200);
+}
+
+.taktis-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mini-stat-box {
+  padding: 8px 10px;
+  border-radius: 11px;
+  background: rgba(9, 9, 23, 0.66);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mini-stat-box strong {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.mini-stat-box span {
+  display: block;
+  margin-top: 1px;
+  font-size: 0.67rem;
+  color: var(--text-400);
+}
+
+/* 7. Certified & Creative Suite Strip */
+.pf-suite-strip {
+  margin-top: 12px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: rgba(15, 16, 36, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.suite-title {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-400);
+}
+
+.suite-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.suite-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.16);
+  border: 1px solid rgba(167, 139, 250, 0.26);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--text-200);
+}
+
+/* 8. Footer Contact Dock & Scannable QR Code */
+.pf-footer {
+  margin-top: 14px;
+  padding: 15px 18px;
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 18px;
+  background: linear-gradient(135deg, rgba(19, 21, 46, 0.96), rgba(11, 12, 28, 0.98));
+  border: 1.5px solid rgba(251, 191, 36, 0.35);
+}
+
+.pf-cta-head {
+  margin: 0 0 10px;
+}
+
+.pf-cta-head strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.pf-cta-head span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--gold-300);
+}
+
+.pf-contact-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 8px 14px;
+}
+
+.pf-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pf-contact-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(124, 58, 237, 0.22);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  color: var(--violet-300);
+}
+
+.pf-contact-text small {
+  display: block;
+  font-size: 0.63rem;
+  line-height: 1.1;
+  color: var(--text-400);
+}
+
+.pf-contact-text strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.pf-qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 10px 7px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #090917;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.pf-qr-box {
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pf-qr-box svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pf-qr-label {
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1e1b4b;
+}
+
+/* 9. Variant 2: Social Media IG Feed / Flyer WA (4:5 — 760x950 px) */
+body[data-format="social"] .pamflet-stage {
+  width: 760px;
+  height: 950px;
+  padding: 28px 32px 26px;
+}
+
+body[data-format="social"] .pf-suite-strip {
+  display: none;
+}
+
+body[data-format="social"] .pf-portrait-wrap {
+  height: 242px;
+}
+
+body[data-format="social"] .pf-portrait-img {
+  height: 236px;
+}
+
+body[data-format="social"] .pf-hero-copy h1 {
+  font-size: 2.1rem;
+}
+
+body[data-format="social"] .pf-lead {
+  margin: 9px 0 12px;
+  font-size: 0.81rem;
+}
+
+body[data-format="social"] .pf-section-label {
+  margin: 12px 0 8px;
+}
+
+body[data-format="social"] .pillar-card {
+  padding: 13px 13px 12px;
+}
+
+body[data-format="social"] .pf-taktis-banner {
+  margin-top: 11px;
+  padding: 13px 16px;
+}
+
+body[data-format="social"] .pf-footer {
+  margin-top: 11px;
+  padding: 13px 16px;
+}
+
+body[data-format="social"] .pf-qr-box {
+  width: 86px;
+  height: 86px;
+}
+
+/* 10. Clean Export, Responsive Scroll & A4 Print Rules */
+body.export-clean {
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  background: #070713 !important;
+}
+
+body.export-clean .toolbar {
+  display: none !important;
+}
+
+body.export-clean .pamflet-stage {
+  margin: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 840px) {
+  .pamflet-scaler {
+    width: 100%;
+    overflow-x: auto;
+    display: flex;
+    justify-content: flex-start;
+    padding-bottom: 0.5rem;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #070713 !important;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .pamflet-stage {
+    width: 210mm !important;
+    height: 297mm !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+}
